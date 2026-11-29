@@ -11624,5 +11624,113 @@
   "paginas": 4,
   "modelo": "gemini-3.5-flash",
   "gerado_em": "2026-11-28T02:56:04Z"
+ },
+ {
+  "numero": 294,
+  "data": "2025-09-01",
+  "resumo": "Esta edição traz o resultado da fase de habilitação do Chamamento Público nº 04/2024, abrindo prazo de 5 dias úteis para recursos. Na gestão de pessoal, destaca-se a nomeação de uma nutricionista concursada para o quadro efetivo da Saúde. O documento publica ainda alterações em cargos comissionados, incluindo a mudança na liderança da Controladoria Geral do Município.",
+  "tipo": "misto",
+  "prazo": "05 (cinco) dias úteis para recurso a contar de 01/09/2025",
+  "relevancia": 1,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Administração",
+   "Unidade de Controle Interno"
+  ],
+  "destaques": [
+   {
+    "titulo": "Resultado de habilitação em Chamamento Público",
+    "texto": "As empresas Jessica Ferreira Mendonça da Mata Ltda e Gustavo Oliveira Picolo Ltda foram declaradas habilitadas no Chamamento Público nº 04/2024. Foi aberto o prazo de 5 dias úteis para a interposição de recursos.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Nomeação de Nutricionista para a Saúde",
+    "texto": "Rubia Daniery Domiciano Ribeiro foi nomeada em caráter efetivo para o cargo de Nutricionista, em virtude de aprovação em concurso público.",
+    "pagina": 2,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Nova nomeação para a Controladoria Geral",
+    "texto": "Cristiane Dorado Alexandrino foi nomeada para ocupar o cargo em comissão de Controladora Geral do Município, após a exoneração de Valério Oliveira de Souza.",
+    "pagina": 5,
+    "categoria": "pessoal"
+   }
+  ],
+  "paginas": 5,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-11-29T01:33:05Z"
+ },
+ {
+  "numero": 293,
+  "data": "2025-08-29",
+  "resumo": "Esta edição traz a publicação de extratos de contratos e de fomento celebrados pela Prefeitura de Frutal. Os destaques incluem a contratação de show sertanejo para a 16ª Festa da Fraternidade, contratação de clínica para internação psiquiátrica via decisão judicial e repasse financeiro para a Associação Abraço Azul (ABRAZ).",
+  "tipo": "contrato",
+  "prazo": "06/09/2025",
+  "relevancia": 1,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal"
+  ],
+  "destaques": [
+   {
+    "titulo": "Contratação de show para a Festa da Fraternidade",
+    "texto": "Foi contratada a dupla sertaneja André e Andrade por R$ 130.000,00 para apresentação no dia 06/09/2025, durante a 16ª Festa da Fraternidade no Parque de Exposição Os Idealistas.",
+    "pagina": 1,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Internação psiquiátrica via decisão judicial",
+    "texto": "A prefeitura contratou a clínica Bem Viver por R$ 47.500,00 para internação e tratamento de paciente com transtornos psicológicos, em cumprimento a ordem judicial.",
+    "pagina": 1,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Repasse financeiro para a Associação Abraço Azul",
+    "texto": "Firmado Termo de Fomento nº 10/2025 para repasse de R$ 291.666,70 em 5 parcelas à Associação Abraço Azul (ABRAZ), com vigência até fevereiro de 2026.",
+    "pagina": 1,
+    "categoria": "outro"
+   }
+  ],
+  "paginas": 1,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-11-29T01:33:15Z"
+ },
+ {
+  "numero": 292,
+  "data": "2025-08-28",
+  "resumo": "Esta edição estabelece as regras para apuração de denúncias relativas ao Programa Minha Casa Minha Vida, concedendo 5 dias para defesa dos notificados. Também institui a computação como complemento à BNCC na rede municipal de ensino e nomeia a comissão avaliadora do benefício Auxílio Atleta.",
+  "tipo": "misto",
+  "prazo": "5 dias para apresentação de contraprova em denúncias do Minha Casa Minha Vida",
+  "relevancia": 2,
+  "orgaos": [
+   "Conselho Municipal de Habitação",
+   "Secretaria Municipal de Assistência Social",
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Esportes",
+   "Secretaria Municipal de Educação e Inclusão"
+  ],
+  "destaques": [
+   {
+    "titulo": "Regras de apuração de denúncias no Minha Casa Minha Vida",
+    "texto": "Formalização de denúncias sobre ocultação de bens ou renda no programa habitação passará pela Secretaria de Assistência Social. O denunciado terá 5 dias para apresentar contraprova (extratos bancários, certidões ou IR).",
+    "pagina": 1,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Computação no currículo da Educação Básica",
+    "texto": "Instituído o ensino de computação como complemento à BNCC na Educação Infantil e Ensino Fundamental municipal. As unidades escolares deverão adequar o Projeto Político Pedagógico e os professores passarão por capacitações.",
+    "pagina": 4,
+    "categoria": "educação"
+   },
+   {
+    "titulo": "Comissão Avaliadora do Auxílio Atleta",
+    "texto": "Nomeados cinco membros para compor a Comissão Técnica de Avaliação das Inscrições para o benefício do Auxílio Atleta (Edital nº 01/2025), com prazo de atuação de 30 dias.",
+    "pagina": 3,
+    "categoria": "pessoal"
+   }
+  ],
+  "paginas": 5,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-11-29T01:33:35Z"
  }
 ]
