@@ -11732,5 +11732,128 @@
   "paginas": 5,
   "modelo": "gemini-3.5-flash",
   "gerado_em": "2026-11-29T01:33:35Z"
+ },
+ {
+  "numero": 291,
+  "data": "2025-08-27",
+  "resumo": "Esta edição oficial destaca a promulgação da Lei nº 6.915/2025, que cria a Casa de Passagem Municipal para acolhimento noturno de pessoas em vulnerabilidade social. Além disso, traz o edital de chamamento público para reforma e construção de arquibancada no Clube dos Veteranos no valor de R$ 80 mil. Por fim, publica licitações para aquisição de insumos para mamografia e materiais de artesanato.",
+  "tipo": "misto",
+  "prazo": "11/09/2025 (licitação de mamografia), 12/09/2025 (licitação de artesanato) e até 30 dias após publicação para propostas do Chamamento Esportivo",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Departamento de Licitações",
+   "Secretaria Municipal de Assistência Social",
+   "Secretaria Municipal de Saúde",
+   "Secretaria Municipal de Esportes"
+  ],
+  "destaques": [
+   {
+    "titulo": "Criação da Casa de Passagem Municipal",
+    "texto": "A Lei nº 6.915/2025 oficializa o funcionamento da Casa de Passagem na Rua Elizio Martins, nº 93, oferecendo acolhimento provisório noturno com higiene, jantar, pernoite e café da manhã para pessoas em situação de rua ou trânsito por até 3 meses.",
+    "pagina": 2,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Licitação de insumos para mamografia (CEAE)",
+    "texto": "O Pregão Eletrônico nº 73/2025 busca adquirir filmes radiológicos para exames de mamografia no Centro Estadual de Atenção Especializada. A sessão de lances será no dia 11/09/2025 às 8h30.",
+    "pagina": 1,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Chamamento Público para obras no Clube dos Veteranos",
+    "texto": "A Secretaria de Esportes abriu o Edital nº 001/2025 para selecionar OSC para construir arquibancada e fazer melhorias no Clube dos Veteranos, com verba de R$ 80.000,00 oriunda de indicação parlamentar.",
+    "pagina": 4,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Licitação de materiais para artesanato",
+    "texto": "O Pregão Eletrônico nº 70/2025 prevê registro de preços para materiais de artesanato destinados às Secretarias de Saúde e Assistência Social. Fase de lances agendada para 12/09/2025 às 8h30.",
+    "pagina": 1,
+    "categoria": "licitação"
+   }
+  ],
+  "paginas": 10,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-11-30T02:09:20Z"
+ },
+ {
+  "numero": 290,
+  "data": "2025-08-26",
+  "resumo": "Esta edição traz o edital de credenciamento de entidades sociais e religiosas de Frutal para atuarem no evento Frutal Rodeo Music 2025, com inscrições de 1º a 5 de setembro. Também apresenta a lista final de casais contemplados na 4ª Edição do Casamento Comunitário, a composição da comissão de julgamento da Vigilância Sanitária e a promulgação de leis para créditos orçamentários suplementares.",
+  "tipo": "misto",
+  "prazo": "05 de setembro de 2025",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Cultura",
+   "Secretaria Municipal de Assistência Social",
+   "Secretaria de Serviços Urbanos",
+   "Secretaria Municipal de Segurança Pública, Trânsito, Transportes e Mobilidade Urbana"
+  ],
+  "destaques": [
+   {
+    "titulo": "Credenciamento de entidades para o Frutal Rodeo Music 2025",
+    "texto": "Abre de 01 a 05 de setembro de 2025 o prazo para instituições filantrópicas e religiosas de Frutal solicitarem gratuitamente a cessão de até 20 tendas para comercialização de bebidas e alimentos durante a festa de aniversário da cidade. A inscrição pode ser feita presencialmente na Secretaria de Cultura ou pelo e-mail cultura@frutal.mg.gov.br.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Lista de contemplados no Casamento Comunitário",
+    "texto": "Divulgada a relação dos casais selecionados para participar da 4ª Edição do Casamento Comunitário promovido pela Secretaria Municipal de Assistência Social.",
+    "pagina": 7,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Nomeação de Comissão da Vigilância Sanitária",
+    "texto": "A Portaria nº 1.170 estabelece os membros julgadores de 1ª, 2ª e 3ª instâncias para análise e emissão de pareceres em processos que tramitam na Vigilância Sanitária local.",
+    "pagina": 6,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Abertura de Créditos Orçamentários",
+    "texto": "Sancionadas as Leis nº 6.913 e nº 6.914, autorizando realocações e aberturas de crédito suplementar no orçamento municipal em valores que somam mais de R$ 2,15 milhões para despesas com segurança, serviços urbanos e outras secretarias.",
+    "pagina": 9,
+    "categoria": "norma"
+   }
+  ],
+  "paginas": 11,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-11-30T02:09:52Z"
+ },
+ {
+  "numero": 289,
+  "data": "2025-08-25",
+  "resumo": "Esta edição traz dois avisos de licitação e extratos de registro de preços da Prefeitura de Frutal. Destacam-se as licitações para aquisição de materiais de expediente e de um veículo pickup 0km para a Secretaria do Produtor Rural. Além disso, foram registradas empresas fornecedoras de gêneros alimentícios para o Distrito de Aparecida de Minas.",
+  "tipo": "misto",
+  "prazo": "09/09/2025",
+  "relevancia": 1,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal do Produtor Rural"
+  ],
+  "destaques": [
+   {
+    "titulo": "Licitação para materiais de expediente",
+    "texto": "Abertura do Pregão Eletrônico nº 71/2025 para eventual fornecimento de materiais de expediente para secretarias e departamentos municipais. A fase de lances ocorrerá no dia 08 de setembro de 2025, às 08:30.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Compra de pickup 0km para o Produtor Rural",
+    "texto": "Abertura do Pregão Eletrônico nº 72/2025 para aquisição de veículo pickup compacta cabine dupla, câmbio automático, destinada à Secretaria Municipal do Produtor Rural. A fase de lances será em 09 de setembro de 2025, às 08:30.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Alimentação para o Distrito de Aparecida de Minas",
+    "texto": "Publicação do extrato da Ata de Registro de Preço nº 043/2025 para fornecimento de produtos de padaria, leite e marmitex, atendendo às secretarias no distrito com vigência até 17/08/2026.",
+    "pagina": 2,
+    "categoria": "outro"
+   }
+  ],
+  "paginas": 2,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-11-30T02:10:06Z"
  }
 ]
