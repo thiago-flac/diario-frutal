@@ -1,5 +1,35 @@
 [
  {
+  "numero": 565,
+  "data": "2026-11-30",
+  "resumo": "Esta edição traz a abertura de licitação para serviços de dosimetria de radiação na área da saúde e a instauração de sindicância administrativa para apurar divergências na entrega de insumos no município.",
+  "tipo": "misto",
+  "prazo": "15/12/2026",
+  "relevancia": 1,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Saúde",
+   "Departamento de Licitações"
+  ],
+  "destaques": [
+   {
+    "titulo": "Pregão para monitoramento de radiação",
+    "texto": "Abertura de licitação para contratação de serviços de dosimetria de radiação ionizante para profissionais expostos e unidades de saúde.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Sindicância administrativa instaurada",
+    "texto": "Portaria instaura sindicância para apurar divergências entre quantidades de insumos declaradas e entregues ao município.",
+    "pagina": 2,
+    "categoria": "pessoal"
+   }
+  ],
+  "paginas": 4,
+  "modelo": "gemini-flash-lite-latest",
+  "gerado_em": "2026-12-01T09:32:30Z"
+ },
+ {
   "numero": 564,
   "data": "2026-11-27",
   "resumo": "Esta edição traz o edital para qualificação de Organizações Sociais de Saúde (OSS) interessadas em gerir serviços de saúde no município, com inscrições em dezembro de 2026. Apresenta também a criação do Conselho e do Fundo dos Direitos da Pessoa com Deficiência, a instituição do Programa Centro de Convivência para Idosos no distrito de Aparecida de Minas, compra de uniformes para agentes de saúde e leis de desafetação de imóveis urbanos.",
@@ -11855,5 +11885,129 @@
   "paginas": 2,
   "modelo": "gemini-3.5-flash",
   "gerado_em": "2026-11-30T02:10:06Z"
+ },
+ {
+  "numero": 288,
+  "data": "2025-08-22",
+  "resumo": "Esta edição traz nomeações, erratas e listas do Minha Casa Minha Vida, sindicância administrativa, licenciamentos ambientais, edital de regularização fundiária, além da anulação do Processo Seletivo nº 04/2025 para oficineiros e extensos registros cadastrais de imóveis.",
+  "tipo": "misto",
+  "prazo": "30 dias",
+  "relevancia": 3,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal do Meio Ambiente",
+   "Secretaria Municipal de Assistência Social",
+   "Secretaria Municipal de Educação e Inclusão"
+  ],
+  "destaques": [
+   {
+    "titulo": "Errata Minha Casa Minha Vida",
+    "texto": "A Secretaria Municipal de Assistência Social publicou errata corrigindo dados de pontuação e nomes na lista de inscritos do programa Minha Casa Minha Vida, Faixa I, no Loteamento Conjunto Francisco Cabreira Moron.",
+    "pagina": 3,
+    "categoria": "habitacao"
+   },
+   {
+    "titulo": "Sindicância contra Servidora",
+    "texto": "Foi instaurada sindicância administrativa investigativa para apurar denúncias de conduta inadequada de servidora efetiva, com prazo de 30 dias para conclusão.",
+    "pagina": 8,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Licenciamento Ambiental Posto",
+    "texto": "Concedida Licença Ambiental Simplificada (LAS/RAS) válida por 10 anos para o Auto Posto Estoril de Frutal Ltda, com diversas condicionantes a serem apresentadas antes da operação.",
+    "pagina": 9,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Regularização Fundiária Bairro XV de Novembro",
+    "texto": "Notificação de posseiros e proprietários para comparecerem à Prefeitura em até 30 dias corridos, munidos de documentos, para adesão à regularização fundiária do núcleo XV de Novembro ou apresentação de impugnação.",
+    "pagina": 19,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Anulação de Processo Seletivo",
+    "texto": "A Secretaria Municipal de Educação anulou o Processo Seletivo nº 04/2025 para contratação de oficineiros (pessoa física) por vício de legalidade. A administração informou que um novo processo será instaurado futuramente após adequações legais.",
+    "pagina": 51,
+    "categoria": "educação"
+   },
+   {
+    "titulo": "Registros Cadastrais",
+    "texto": "As páginas 27 a 50 contêm uma relação detalhada de nomes, CPFs e endereços de contribuintes vinculados a diversos imóveis no município.",
+    "pagina": 27,
+    "categoria": "outro"
+   }
+  ],
+  "paginas": 51,
+  "modelo": "gemini-flash-lite-latest",
+  "gerado_em": "2026-12-01T09:34:32Z"
+ },
+ {
+  "numero": 287,
+  "data": "2025-08-21",
+  "resumo": "Esta edição (287) traz o aviso de licitação para reagentes laboratoriais, nomeações de comissões especiais para avaliação de software e eventos de aniversário do município, além de diversos decretos de abertura de créditos adicionais suplementares, anulações de dotações e remanejamentos orçamentários para o exercício de 2025.",
+  "tipo": "misto",
+  "prazo": "03/09/2025",
+  "relevancia": 1,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Departamento de Licitações",
+   "Secretaria Municipal de Administração",
+   "Secretaria Municipal de Finanças e Planejamento",
+   "Secretaria Municipal de Meio Ambiente",
+   "Secretaria Municipal de Planejamento de Obras e Serviços Urbanos",
+   "Secretaria Municipal de Assistência Social",
+   "Secretaria Municipal de Cultura, Lazer, Esporte e Inclusão",
+   "Secretaria Municipal de Desenvolvimento Econômico, Turismo e Inovação",
+   "Secretaria Municipal de Educação",
+   "Procuradoria Geral do Município",
+   "Fundo Municipal de Saúde",
+   "Fundo Municipal de Assistência Social",
+   "Fundo Municipal do Meio Ambiente",
+   "Secretaria Municipal do Produtor Rural",
+   "Secretaria de Serviços Urbanos",
+   "Secretaria Municipal de Esporte",
+   "Secretaria Municipal de Segurança Pública, Trânsito, Transportes e Mobilidade Urbana"
+  ],
+  "destaques": [
+   {
+    "titulo": "Pregão para Insumos de Laboratório",
+    "texto": "Aviso de licitação para registro de preços visando a aquisição de reagentes e insumos para o laboratório municipal de análises clínicas.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Comissão de Avaliação de Software",
+    "texto": "Nomeada comissão especial para acompanhar a contratação de sistema web para gestão e auditoria do Valor Adicionado Municipal (VAF).",
+    "pagina": 2,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Comissões de Patrocínio e Aniversário",
+    "texto": "Decretos nomeiam comissões para avaliar pedidos de patrocínio de entidades e para organizar, executar e fiscalizar o evento de aniversário do município.",
+    "pagina": 3,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Crédito Adicional por Alteração de Fonte",
+    "texto": "O Decreto nº 13.650 abre crédito adicional suplementar no valor de R$ 1.573.600,01 para reforço orçamentário em áreas como administração, educação, assistência social e saúde.",
+    "pagina": 73,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Crédito Adicional Suplementar",
+    "texto": "Abertura de crédito adicional por superávit financeiro do exercício anterior no valor de R$ 454.458,29 para reforço orçamentário de dotações de várias secretarias.",
+    "pagina": 98,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Suplementação de Crédito Especial",
+    "texto": "Abertura de crédito adicional suplementar no valor de R$ 19.304.571,37 para inclusão de elemento de despesa na LOA, reforçando dotações de serviços urbanos e segurança.",
+    "pagina": 105,
+    "categoria": "norma"
+   }
+  ],
+  "paginas": 191,
+  "modelo": "gemini-flash-lite-latest",
+  "gerado_em": "2026-12-01T09:39:50Z"
  }
 ]
