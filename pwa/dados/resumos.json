@@ -1,5 +1,56 @@
 [
  {
+  "numero": 566,
+  "data": "2026-12-01",
+  "resumo": "Esta edição traz extrato de contrato para aquisição de kits pedagógicos, resultado preliminar de edital de premiação cultural, exoneração e nomeação de cargo em comissão, além de leis sobre gratificação para agentes de contratação e alterações na estrutura organizacional e quantitativo de cargos da prefeitura.",
+  "tipo": "misto",
+  "prazo": "05/11/2027",
+  "relevancia": 1,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Educação",
+   "Secretaria Municipal de Cultura",
+   "Secretaria Municipal de Administração",
+   "Secretaria Municipal de Obras",
+   "Fundação Hospital Frei Gabriel"
+  ],
+  "destaques": [
+   {
+    "titulo": "Aquisição de Kits Pedagógicos",
+    "texto": "Extrato de contrato com a empresa A Página Distribuidora de Livros Ltda no valor global de R$ 1.101.926,85 para atendimento à Secretaria Municipal de Educação.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Resultado Preliminar de Cultura",
+    "texto": "Divulgada a listagem preliminar de habilitação dos projetos selecionados no Edital de Premiação dos Pontos de Cultura nº 03/2026.",
+    "pagina": 2,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Movimentação de Cargo em Comissão",
+    "texto": "Valdelice Aparecida dos Santos foi exonerada do cargo de Assessora de Suporte à Gestão II na Secretaria de Administração e nomeada para o cargo de Assessor de Suporte à Gestão I na Secretaria de Obras.",
+    "pagina": 3,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Gratificação para Agentes de Contratação",
+    "texto": "Lei nº 7.064 institui gratificação a servidores designados como pregoeiros, agentes de contratação e comissão de contratação, estendendo a aplicação à Fundação Hospital Frei Gabriel.",
+    "pagina": 5,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Alteração na Estrutura Organizacional",
+    "texto": "Lei nº 7.065 altera a estrutura da Secretaria Municipal de Obras, detalhando as atribuições da Diretoria de Projetos e Convênios e atualizando o anexo de cargos em comissão.",
+    "pagina": 6,
+    "categoria": "norma"
+   }
+  ],
+  "paginas": 10,
+  "modelo": "gemini-flash-lite-latest",
+  "gerado_em": "2026-12-02T16:26:30Z"
+ },
+ {
   "numero": 565,
   "data": "2026-11-30",
   "resumo": "Esta edição traz a abertura de licitação para serviços de dosimetria de radiação na área da saúde e a instauração de sindicância administrativa para apurar divergências na entrega de insumos no município.",
@@ -12009,5 +12060,84 @@
   "paginas": 191,
   "modelo": "gemini-flash-lite-latest",
   "gerado_em": "2026-12-01T09:39:50Z"
+ },
+ {
+  "numero": 286,
+  "data": "2025-08-20",
+  "resumo": "Esta edição traz a exoneração de uma servidora comissionada da Secretaria Municipal de Saúde e a autorização de doação de três grandes imóveis públicos para empresas privadas (Cervejaria Cidade Imperial, Transportadora Cidade Imperial e Transben Transportes), com encargos voltados a investimentos e geração de empregos no município.",
+  "tipo": "misto",
+  "prazo": "30 meses para entrar em plena atividade",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Saúde",
+   "Secretaria Municipal de Desenvolvimento Econômico, Parcerias e Inovação",
+   "Conselho Municipal de Desenvolvimento Econômico de Frutal/MG - CODEF"
+  ],
+  "destaques": [
+   {
+    "titulo": "Exoneração na Saúde",
+    "texto": "Juliana Pereira Dias foi exonerada do cargo em comissão de Assessora Administrativa I da Secretaria Municipal de Saúde a partir de 20 de agosto de 2025.",
+    "pagina": 1,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Doação para Cervejaria Cidade Imperial",
+    "texto": "O município autorizou a doação de uma gleba de terras de 55.915,61 m² para expansão de fábrica de bebidas, com investimento mínimo de R$ 60 milhões e geração de ao menos 40 empregos no primeiro ano.",
+    "pagina": 2,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Doação para Transportadora Cidade Imperial",
+    "texto": "Foi autorizada a doação de área de 35.063,19 m² para expansão de transportadora, exigindo investimento não inferior a R$ 3 milhões e a criação de no mínimo 20 empregos.",
+    "pagina": 6,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Doação para Transben Transportes",
+    "texto": "Aprovada a doação de gleba de 53.964,21 m² para instalação de filial, condicionada a investimento de pelo menos R$ 5 milhões e geração de no mínimo 100 empregos diretos no primeiro ano.",
+    "pagina": 10,
+    "categoria": "norma"
+   }
+  ],
+  "paginas": 13,
+  "modelo": "gemini-flash-lite-latest",
+  "gerado_em": "2026-12-02T16:27:08Z"
+ },
+ {
+  "numero": 285,
+  "data": "2025-08-19",
+  "resumo": "Esta edição traz o aviso de licitação para compra de veículos para a Secretaria de Saúde, a abertura de dispensa eletrônica para internação psiquiátrica de paciente e a aprovação do decreto do novo loteamento Chácaras Boa Vista.",
+  "tipo": "misto",
+  "prazo": "01/09/2025",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Saúde",
+   "Secretaria Municipal de Planejamento, Obras e Serviços Urbanos"
+  ],
+  "destaques": [
+   {
+    "titulo": "Pregão para Veículos da Saúde",
+    "texto": "A Prefeitura abriu licitação para adquirir dois veículos de passeio, um SUV e um veículo de 7 lugares para a Secretaria Municipal de Saúde. O início da fase de lances está marcado para o dia 01 de setembro de 2025.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Dispensa Eletrônica para Saúde",
+    "texto": "Foi publicada dispensa para contratação de clínica especializada para internação psiquiátrica imediata de paciente por ordem judicial. O recebimento de propostas vai de 20/08/2025 até 25/08/2025.",
+    "pagina": 1,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Aprovação do Loteamento Chácaras Boa Vista",
+    "texto": "O Decreto nº 13.835 aprovou o projeto do loteamento Chácaras Boa Vista, com exigência de registro em cartório em até 180 dias e prazo de até 48 meses para execução de infraestrutura básica como água, esgoto e asfalto.",
+    "pagina": 2,
+    "categoria": "obras"
+   }
+  ],
+  "paginas": 4,
+  "modelo": "gemini-flash-lite-latest",
+  "gerado_em": "2026-12-02T16:27:25Z"
  }
 ]
