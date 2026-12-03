@@ -1,5 +1,72 @@
 [
  {
+  "numero": 568,
+  "data": "2026-12-03",
+  "resumo": "Esta edição traz extratos de atas de registro de preços para materiais hidráulicos e de expediente, aviso de licitação para capacitação em máquinas pesadas, permissão de uso de imóvel no Distrito Industrial para empresa, exonerações de cargos em comissão e retificação de CNPJ em decreto anterior.",
+  "tipo": "misto",
+  "prazo": "18/12/2026",
+  "relevancia": 1,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Desenvolvimento Econômico, Parcerias, Turismo e Inovação",
+   "Secretaria Municipal de Finanças e Planejamento",
+   "Secretaria Municipal de Obras",
+   "Departamento de Licitação"
+  ],
+  "destaques": [
+   {
+    "titulo": "Aviso de Licitação - Máquinas Pesadas",
+    "texto": "Abertura de pregão eletrônico para contratação de serviços de capacitação e qualificação profissional em operação de máquinas pesadas. A fase de lances inicia-se no dia 18 de dezembro de 2026, às 08:30 horas.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Permissão de Uso de Imóvel Industrial",
+    "texto": "Autorizada a permissão de uso da Gleba 06 no Distrito Industrial 2 para a empresa Porto de Areia Vieira de Comendador Gomes Ltda. A empresa deve iniciar a implantação em 60 dias, concluir em 6 meses e gerar empregos.",
+    "pagina": 2,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Exonerações de Cargos em Comissão",
+    "texto": "Foram exonerados servidores de cargos em comissão nas Secretarias de Finanças e Planejamento, Desenvolvimento Econômico e Obras, com efeitos retroativos a 30 de novembro de 2026.",
+    "pagina": 6,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Retificação de CNPJ",
+    "texto": "Retificado o anexo de decreto anterior para corrigir o CNPJ da empresa De Lima Serviços Médicos Ltda.",
+    "pagina": 9,
+    "categoria": "norma"
+   }
+  ],
+  "paginas": 9,
+  "modelo": "gemini-flash-lite-latest",
+  "gerado_em": "2026-12-03T20:42:20Z"
+ },
+ {
+  "numero": 567,
+  "data": "2026-12-02",
+  "resumo": "Esta edição do Diário Oficial de Frutal traz o aviso de licitação na modalidade Pregão Eletrônico nº 134/2026. O objetivo é a contratação de empresa especializada para serviços de cabeamento de rede e implantação de rede óptica no Paço Municipal.",
+  "tipo": "licitação",
+  "prazo": "17/12/2026",
+  "relevancia": 1,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Departamento de Licitações"
+  ],
+  "destaques": [
+   {
+    "titulo": "Pregão Eletrônico para Rede de Computadores",
+    "texto": "A Prefeitura abriu licitação para contratar empresa para prestação de serviços de cabeamento de rede no Paço Municipal, incluindo fornecimento de materiais, mão de obra e implantação de rede óptica entre o CPD e as Secretarias. A sessão pública para início dos lances ocorre em 17 de dezembro de 2026.",
+    "pagina": 1,
+    "categoria": "licitação"
+   }
+  ],
+  "paginas": 1,
+  "modelo": "gemini-flash-lite-latest",
+  "gerado_em": "2026-12-03T20:43:00Z"
+ },
+ {
   "numero": 566,
   "data": "2026-12-01",
   "resumo": "Esta edição traz extrato de contrato para aquisição de kits pedagógicos, resultado preliminar de edital de premiação cultural, exoneração e nomeação de cargo em comissão, além de leis sobre gratificação para agentes de contratação e alterações na estrutura organizacional e quantitativo de cargos da prefeitura.",
@@ -12139,5 +12206,41 @@
   "paginas": 4,
   "modelo": "gemini-flash-lite-latest",
   "gerado_em": "2026-12-02T16:27:25Z"
+ },
+ {
+  "numero": 284,
+  "data": "2025-08-18",
+  "resumo": "Esta edição traz o Decreto nº 13.834/2025, que delega poderes financeiros aos gestores do Fundo Municipal de Esporte para movimentação bancária. Além disso, publica o Edital de Seleção nº 01/2025 do Programa Auxílio Atleta, oferecendo 8 bolsas de R$ 759,00 mensais por 12 meses para atletas de Frutal que competiram em 2024. As inscrições ocorrem entre 20 e 25 de agosto de 2025.",
+  "tipo": "misto",
+  "prazo": "Inscrições para o Auxílio Atleta de 20 a 25 de agosto de 2025",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Esportes",
+   "Conselho Municipal de Esporte"
+  ],
+  "destaques": [
+   {
+    "titulo": "Abertura do Programa Auxílio Atleta 2025",
+    "texto": "Seleção de 8 atletas locais de modalidades individuais para concessão de auxílio financeiro no valor mensal de R$ 759,00 durante 12 meses. O candidato deve residir em Frutal e ter participado de competição oficial em 2024.",
+    "pagina": 3,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Prazo para inscrições no Auxílio Atleta",
+    "texto": "Os interessados devem se inscrever entre os dias 20 e 25 de agosto de 2025. A entrega da documentação comprobatória ocorrerá presencialmente na Secretaria de Esportes do dia 26 ao dia 29 de agosto.",
+    "pagina": 4,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Delegação de movimentação financeira do Fundo de Esporte",
+    "texto": "O Decreto nº 13.834 concede amplos poderes ao Presidente e Tesoureiro do Conselho Municipal de Esporte para assinar documentos bancários, efetuar pagamentos, saques e transferências no Fundo Municipal de Esporte.",
+    "pagina": 1,
+    "categoria": "norma"
+   }
+  ],
+  "paginas": 9,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-03T20:44:58Z"
  }
 ]
