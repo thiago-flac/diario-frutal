@@ -12242,5 +12242,139 @@
   "paginas": 9,
   "modelo": "gemini-3.5-flash",
   "gerado_em": "2026-12-03T20:44:58Z"
+ },
+ {
+  "numero": 283,
+  "data": "2025-08-15",
+  "resumo": "Esta edição reúne importantes leis municipais, com destaque para a proibição de nomeação de condenados por violência doméstica, maus-tratos a animais e crimes sexuais em cargos públicos, além da lei que disciplina o recolhimento de veículos abandonados nas vias públicas. Também traz a regulamentação sobre patrocínios públicos e privados, convocação de voluntárias do Programa Brasil Alfabetizado, abertura de licitação para hospedagem e decretos de desapropriação de imóveis para obras viárias.",
+  "tipo": "misto",
+  "prazo": "19/08/2025",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Educação e Inclusão",
+   "Secretaria Municipal de Segurança Pública, Trânsito, Transportes e Mobilidade Urbana",
+   "Fundo Municipal de Saúde",
+   "Câmara de Vereadores"
+  ],
+  "destaques": [
+   {
+    "titulo": "Regras e multas para remoção de veículos abandonados nas vias",
+    "texto": "Foi sancionada a lei que permite à Prefeitura adesivar e guinchar veículos parados há mais de 10 dias em estado de abandono. O proprietário terá 15 dias para remoção antes do recolhimento ao depósito municipal, sujeito a multa de 100 UFM e leilão em 90 dias.",
+    "pagina": 16,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Vedação de nomeação para condenados por crimes específicos",
+    "texto": "Lei proíbe a posse ou contratação na administração pública direta e indireta de pessoas condenadas com trânsito em julgado por violência contra a mulher, maus-tratos a animais ou crimes contra a dignidade sexual.",
+    "pagina": 18,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Regulamentação de patrocínios públicos e privados no município",
+    "texto": "Estabelece critérios e regras para o Município patrocinar eventos culturais, sociais e esportivos da iniciativa privada, bem como para receber recursos de empresas privadas em eventos públicos.",
+    "pagina": 3,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Convocação do Programa Brasil Alfabetizado",
+    "texto": "Candidatas aprovadas na 2ª chamada pública do Programa Brasil Alfabetizado devem comparecer à Secretaria de Educação até 19/08/2025 para entregar documentos e assinar o termo de compromisso.",
+    "pagina": 2,
+    "categoria": "educação"
+   },
+   {
+    "titulo": "Credenciamento para prestação de serviços de hospedagem",
+    "texto": "Abertura de credenciamento eletrônico para contratação de estabelecimentos hoteleiros localizados em Frutal para atender às Secretarias Municipais. A sessão pública ocorrerá em 18/09/2025.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Desapropriação de áreas para duplicação e abertura de ruas",
+    "texto": "Decretos declaram de utilidade pública terrenos no loteamento Jardim Brasil e na Fazenda São Bento da Ressaca para obras de duplicação da Rua São Francisco de Sales e abertura de novas vias públicas.",
+    "pagina": 20,
+    "categoria": "obras"
+   }
+  ],
+  "paginas": 49,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-05T02:38:06Z"
+ },
+ {
+  "numero": 282,
+  "data": "2025-08-14",
+  "resumo": "Esta edição publica as listas de classificação geral do Edital nº 002/2025 da Secretaria Municipal de Assistência Social para diferentes grupos de beneficiários. Além disso, traz a decretação de luto oficial de três dias na cidade e contrato para fornecimento de óculos e exames oculares. Por fim, constam prorrogações e aditivos em contratos de obras de escolas municipais e alteração de preço em registro de licitação.",
+  "tipo": "misto",
+  "prazo": "Luto oficial por 3 dias a partir de 14/08/2025; prorrogação de contrato de obra até 26/05/2025",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Assistência Social",
+   "Secretaria Municipal de Saúde"
+  ],
+  "destaques": [
+   {
+    "titulo": "Classificação do Edital da Assistência Social",
+    "texto": "Divulgada a classificação geral de inscritos do Edital 002/2025 da SMAS nas categorias vulneráveis, idosos, pessoas com deficiência e não vulneráveis.",
+    "pagina": 1,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Decreto de luto oficial municipal",
+    "texto": "Decretado luto oficial de três dias no município pelo falecimento do empresário José Bernabe, com a bandeira mantida a meio mastro.",
+    "pagina": 22,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Atendimento de saúde ocular e óculos de grau",
+    "texto": "Firmado contrato de R$ 74.036,16 com a Emedic Center Barretos para fornecimento de exames e óculos de grau pelo Projeto Miguilim.",
+    "pagina": 24,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Prorrogação de obra na E.M. Frei Teodósio",
+    "texto": "Prorrogado por mais 90 dias o prazo de vigência do contrato de reforma e ampliação da escola municipal.",
+    "pagina": 21,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Aditivo em obra de escola em Aparecida de Minas",
+    "texto": "Adicionado R$ 13.234,09 ao contrato de construção de muro e rampa na E.M. Antônio Aparecido de Queiroz, totalizando R$ 277.207,35.",
+    "pagina": 24,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Reajuste de preço em laticínios",
+    "texto": "Deferido parcialmente reequilíbrio econômico no Pregão nº 87/2024 para a empresa Laticínios Jaó, alterando valor do item 19 para R$ 5,25.",
+    "pagina": 23,
+    "categoria": "licitação"
+   }
+  ],
+  "paginas": 24,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-05T02:38:51Z"
+ },
+ {
+  "numero": 281,
+  "data": "2025-08-13",
+  "resumo": "Esta edição do Diário Oficial de Frutal traz o aviso de revogação do Pregão Eletrônico nº 47/2025. O processo licitatório visava a contratação de empresa especializada na administração e gerenciamento do Cartão Social para beneficiários da Secretaria de Assistência Social. A revogação foi motivada por falhas e inadequações na descrição do objeto no termo de referência.",
+  "tipo": "licitação",
+  "prazo": "",
+  "relevancia": 1,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Departamento de Licitações",
+   "Secretaria Municipal de Assistência Social"
+  ],
+  "destaques": [
+   {
+    "titulo": "Revogação do Pregão do Cartão Social",
+    "texto": "Foi anulado o Pregão Eletrônico nº 47/2025 que visava contratar empresa para gerenciar cartões alimentícios de beneficiários sociais. O motivo foi a inadequação na descrição do objeto no termo de referência.",
+    "pagina": 1,
+    "categoria": "licitação"
+   }
+  ],
+  "paginas": 1,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-05T02:39:03Z"
  }
 ]
