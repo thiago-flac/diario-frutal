@@ -12376,5 +12376,126 @@
   "paginas": 1,
   "modelo": "gemini-3.5-flash",
   "gerado_em": "2026-12-05T02:39:03Z"
+ },
+ {
+  "numero": 280,
+  "data": "2025-08-12",
+  "resumo": "Esta edição destaca o Decreto nº 13.827/2025, que concede permissão de uso das vias públicas para controle de acesso no Residencial Jardim Europa, transferindo serviços de manutenção para a associação de moradores. Apresenta também a contratação de R$ 757 mil para serviços de limpeza urbana e roçada, prazo para regularização em chamada pública de serviços médicos e dispensas de licenciamento ambiental emitidas pela SEMMA.",
+  "tipo": "misto",
+  "prazo": "03 dias úteis a contar da publicação para Chamada Pública 05/2024",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Departamento de Licitações",
+   "Secretaria Municipal de Serviços Urbanos",
+   "Secretaria Municipal do Meio Ambiente - SEMMA"
+  ],
+  "destaques": [
+   {
+    "titulo": "Permissão de controle de acesso no Residencial Jardim Europa",
+    "texto": "O Decreto nº 13.827/2025 outorga o uso de vias públicas do loteamento para a Associação dos Moradores implementar portarias e controle de acesso, transferindo a ela os custos de manutenção de vias, iluminação e limpeza.",
+    "pagina": 12,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Contrato de R$ 757 mil para limpeza urbana",
+    "texto": "Formalizada a contratação da União Cooperativa de Transportes para locação de caminhão caçamba, furgão, equipamentos e mão de obra destinada a serviços de capina, roçada e limpeza de bocas de lobo.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Prazo de 3 dias em Chamada Pública de Saúde",
+    "texto": "Três empresas médicas foram declaradas inabilitadas por ausência de CRM, diploma ou comprovação de especialidade reumatológica, abrindo-se o prazo legal de 3 dias úteis para apresentação dos documentos faltantes.",
+    "pagina": 1,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Dispensa ambiental para reservatório de diesel",
+    "texto": "A SEMMA concedeu dispensa de licenciamento ambiental por 10 anos para a empresa Beverage Pack Company S/A operar sistema de abastecimento aéreo de diesel na BR-364.",
+    "pagina": 10,
+    "categoria": "outro"
+   }
+  ],
+  "paginas": 15,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-06T01:52:26Z"
+ },
+ {
+  "numero": 279,
+  "data": "2025-08-11",
+  "resumo": "Esta edição traz o extrato de repasse financeiro de R$ 140 mil para a APAE de Frutal e a nomeação de comissão encarregada da seleção de diretores para a rede municipal de ensino. Também estabelece a regularização fundiária de interesse social (REURB-S) para o núcleo urbano Cidade Jardim. Por fim, publica a autorização sanitária para venda de retinóides em duas drogarias do município.",
+  "tipo": "misto",
+  "prazo": "Vigência do Termo de Fomento da APAE de 31/07/2025 a 30/07/2026",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Educação e Inclusão",
+   "Secretaria Municipal de Saúde",
+   "Departamento Municipal de Vigilância Sanitária"
+  ],
+  "destaques": [
+   {
+    "titulo": "Repasse financeiro para a APAE Frutal",
+    "texto": "Firmado Termo de Fomento de R$ 140.000,00, dividido em 7 parcelas, para a Associação de Pais e Amigos dos Excepcionais. O contrato tem vigência até 30 de julho de 2026.",
+    "pagina": 1,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Comissão de escolha para diretores escolares",
+    "texto": "Nomeia membros da Secretaria de Educação, Sindicato e Conselho de Educação para compor a comissão de avaliação e monitoramento da escolha de diretores das escolas municipais.",
+    "pagina": 2,
+    "categoria": "educação"
+   },
+   {
+    "titulo": "Regularização fundiária no núcleo Cidade Jardim",
+    "texto": "Decreto institui a modalidade REURB-Social para o bairro Cidade Jardim, permitindo o avanço nos processos de regularização de imóveis residenciais da região.",
+    "pagina": 3,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Autorização para dispensação de retinóides",
+    "texto": "Publicado o cadastro das empresas Lider Organização Comercial e Drogaria Estudantil Paiva e Perim para comercialização de medicamentos à base de retinóides de uso sistêmico.",
+    "pagina": 4,
+    "categoria": "saúde"
+   }
+  ],
+  "paginas": 5,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-06T01:52:44Z"
+ },
+ {
+  "numero": 278,
+  "data": "2025-08-08",
+  "resumo": "A edição traz o aviso de abertura de licitação para serviços de chaveiro, cadeados e carimbos para a administração municipal. Também apresenta um extrato de ata de adesão para serviço de transporte escolar no valor de R$ 12,3 milhões e a rescisão de um contrato de internação psiquiátrica após alta médica da paciente.",
+  "tipo": "misto",
+  "prazo": "27 de agosto de 2025",
+  "relevancia": 1,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Educação"
+  ],
+  "destaques": [
+   {
+    "titulo": "Licitação para chaveiro, cadeados e carimbos",
+    "texto": "Abertura do Pregão Eletrônico nº 58/2025 para aquisição eventual de cadeados, serviços de chaveiro e confecção de carimbos. A sessão pública de lances está marcada para o dia 27 de agosto de 2025, às 8h30.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Contratação de serviço de transporte escolar",
+    "texto": "Publicação de extrato de ata de adesão para contratação da empresa Leaphar Locadora de Veículos Ltda. O serviço abrange transporte escolar convencional e adaptado com motorista, combustível e manutenção no valor total de R$ 12.342.604,50 até março de 2026.",
+    "pagina": 1,
+    "categoria": "educação"
+   },
+   {
+    "titulo": "Rescisão de contrato de internação médica",
+    "texto": "Rescisão do contrato nº 116/2024 com a empresa Bem Viver Clínica Médica Ltda., referente à internação psiquiátrica de urgência, motivada pela alta médica da paciente para acompanhamento pela rede municipal.",
+    "pagina": 1,
+    "categoria": "saúde"
+   }
+  ],
+  "paginas": 1,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-06T01:52:56Z"
  }
 ]
