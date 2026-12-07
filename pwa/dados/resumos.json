@@ -12497,5 +12497,134 @@
   "paginas": 1,
   "modelo": "gemini-3.5-flash",
   "gerado_em": "2026-12-06T01:52:56Z"
+ },
+ {
+  "numero": 277,
+  "data": "2025-08-07",
+  "resumo": "Esta edição traz normas importantes com impacto direto na saúde e na educação do município. A Lei nº 6.901 institui o Serviço Municipal de Regulação em Saúde, garantindo transparência nas filas de espera do SUS e direitos aos pacientes. A Lei nº 6.902 regulamenta a gestão democrática e os critérios para escolha de diretores escolares. Também foram nomeadas a comissão do Programa Família Acolhedora e a Encarregada de Dados (DPO) da prefeitura.",
+  "tipo": "misto",
+  "prazo": "7 dias úteis para resposta a recurso sobre classificação de risco no SUS; 3 dias úteis para envio de dados das listas de espera aos órgãos de controle.",
+  "relevancia": 3,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Saúde",
+   "Secretaria Municipal de Educação e Inclusão",
+   "Câmara de Vereadores"
+  ],
+  "destaques": [
+   {
+    "titulo": "Transparência e direito a recurso nas filas do SUS",
+    "texto": "A Lei nº 6.901 assegura que o paciente tenha acesso imediato à sua posição na fila de espera, número de protocolo e grau de risco. Em caso de discórdia da classificação, o cidadão pode apresentar recurso, que deve ser julgado em até 7 dias úteis.",
+    "pagina": 3,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Regras para encaixe de pacientes em vagas ociosas",
+    "texto": "Para evitar desperdício de consultas e exames por ausência de faltosos, o município permitiu o encaixe presencial, atendendo prioritariamente por ordem de chegada aos que aguardarem após o término das consultas agendadas.",
+    "pagina": 4,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Regulamentação para escolha de Diretores Escolares",
+    "texto": "A Lei nº 6.902 institui a gestão democrática nas escolas municipais e CEMEIs. Para concorrer a diretor, o servidor efetivo deve ter ao menos 3 anos na rede municipal, formação em Gestão Escolar, aprovação em prova escrita e apresentar Plano de Gestão de 4 anos.",
+    "pagina": 6,
+    "categoria": "educação"
+   },
+   {
+    "titulo": "Nomeação de Encarregada de Dados (DPO)",
+    "texto": "A Portaria nº 1.168 nomeia Juliany Ferreira Braga para atuar no cumprimento da LGPD na Prefeitura, canalizando dúvidas e solicitações de cidadãos sobre tratamento de dados pessoais.",
+    "pagina": 2,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Comissão do Programa Família Acolhedora",
+    "texto": "A Portaria nº 1.167 nomeia a equipe de gestão do Programa Família Acolhedora para dar início formal à implementação do serviço de acolhimento no município.",
+    "pagina": 1,
+    "categoria": "outro"
+   }
+  ],
+  "paginas": 9,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-07T02:01:41Z"
+ },
+ {
+  "numero": 276,
+  "data": "2025-08-06",
+  "resumo": "Esta edição traz o aviso de licitação via pregão eletrônico para aquisição de fórmulas manipuladas voltadas à rede municipal de saúde. Na área da educação, há a convocação de candidata aprovada para atuar no Programa Brasil Alfabetizado. Além disso, foi publicado um edital de notificação para regularização fundiária (REURB) referente aos imóveis localizados no bairro Cidade Jardim.",
+  "tipo": "misto",
+  "prazo": "30 dias corridos a contar de 06/08/2025 (REURB); 19/08/2025 (Pregão Eletrônico); 07/08/2025 a 11/08/2025 (Convocação Educação)",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Departamento de Licitações",
+   "Secretaria Municipal de Saúde",
+   "Secretaria Municipal de Educação e Inclusão"
+  ],
+  "destaques": [
+   {
+    "titulo": "Licitação para fórmulas manipuladas",
+    "texto": "Abertura de pregão eletrônico nº 62/2025 para compra de fórmulas manipuladas destinadas à Farmácia Municipal, UBS e CEAE. A sessão de lances será realizada no dia 19 de agosto de 2025, às 09h00, pelo site LicitaNet.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Convocação para o Programa Brasil Alfabetizado",
+    "texto": "Convocação da candidata aprovada Karina Honorato de Souza para o Programa Brasil Alfabetizado. Ela deve comparecer ao Departamento Pedagógico da Secretaria de Educação entre 07/08/2025 e 11/08/2025 para assinar o Termo de Compromisso.",
+    "pagina": 2,
+    "categoria": "educação"
+   },
+   {
+    "titulo": "Regularização Fundiária no Bairro Cidade Jardim",
+    "texto": "Notificação a posseiros, proprietários e confrontantes de imóveis do bairro Cidade Jardim sobre a conclusão das etapas preparatórias da REURB. Os notificados têm até 30 dias corridos a contar da publicação para aderir ao procedimento ou apresentar impugnação na Praça Dr. França, nº 100.",
+    "pagina": 3,
+    "categoria": "obras"
+   }
+  ],
+  "paginas": 18,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-07T02:02:13Z"
+ },
+ {
+  "numero": 275,
+  "data": "2025-08-05",
+  "resumo": "Esta edição traz a convocação de profissionais de saúde aprovados em processo seletivo para atuarem na APAC e no Presídio de Frutal, estabelecendo prazo para entrega de documentos. Além disso, apresenta aditivos e prorrogações de contratos de obras em escolas municipais. Por fim, publica as atas das oitivas públicas da Política Nacional Aldir Blanc (PNAB), definindo a partilha de verbas culturais.",
+  "tipo": "misto",
+  "prazo": "15 dias corridos a partir de 05/08/2025 para entrega de documentos do processo seletivo da saúde",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Saúde",
+   "Secretaria Municipal de Cultura",
+   "Conselho Municipal de Cultura"
+  ],
+  "destaques": [
+   {
+    "titulo": "Convocação de profissionais para saúde prisional",
+    "texto": "Convocação dos aprovados no Processo Seletivo nº 005/2025 para atuação na APAC Masculina e no Presídio de Frutal. Os convocados devem apresentar os documentos exigidos em até 15 dias corridos no RH da Prefeitura.",
+    "pagina": 3,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Aditivo para reforma da Escola Frei Teodósio",
+    "texto": "O contrato para reforma e ampliação da Escola Municipal Frei Teodósio teve aditivo no valor de R$ 21.401,73 e prazo prorrogado por 6 meses, estendendo a vigência até 26/11/2025.",
+    "pagina": 1,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Prorrogação de obra em escola de Aparecida de Minas",
+    "texto": "Prorrogado até 17/09/2025 o prazo para conclusão da construção de muro e rampa de acesso na Escola Municipal Antônio Aparecido de Queiroz.",
+    "pagina": 1,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Partilha de verbas da Lei Aldir Blanc (PNAB 2025)",
+    "texto": "Publicação do plano detalhado de aplicação de R$ 438.121,44 para o setor cultural, distribuindo recursos em editais para pontos de cultura, artesanato, artes cênicas, audiovisual, música, literatura e cultura popular.",
+    "pagina": 19,
+    "categoria": "outro"
+   }
+  ],
+  "paginas": 30,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-07T02:02:57Z"
  }
 ]
