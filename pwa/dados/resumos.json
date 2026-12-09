@@ -1,5 +1,46 @@
 [
  {
+  "numero": 570,
+  "data": "2026-12-08",
+  "resumo": "Esta edição reúne extratos de atas de registro de preços da Prefeitura de Frutal. Os documentos contemplam a compra e instalação de playgrounds e materiais de recreação para a rede municipal de ensino, confecção de uniformes administrativos para a saúde pela APAC e o fornecimento de insumos para diabetes em cumprimento a ordem judicial.",
+  "tipo": "licitação",
+  "prazo": "",
+  "relevancia": 1,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Saúde (SMS)"
+  ],
+  "destaques": [
+   {
+    "titulo": "Playgrounds infantis para CMEIs",
+    "texto": "Formalizada ata com a empresa A R F Distribuidora (R$ 168.300,00) para fornecimento e instalação de parques infantis nos CMEIs do município.",
+    "pagina": 1,
+    "categoria": "educação"
+   },
+   {
+    "titulo": "Materiais de recreação escolar",
+    "texto": "Ata de registro de preços com as empresas CDC Vendas Brasil e VJS Comércio e Serviços, totalizando R$ 54.750,00, para atender escolas e CMEIs.",
+    "pagina": 1,
+    "categoria": "educação"
+   },
+   {
+    "titulo": "Bomba de insulina por decisão judicial",
+    "texto": "Aquisição de sistema de infusão contínua de insulina e insumos junto à empresa Mat Med Hospitalar (R$ 3.096,00) para atendimento de decisão judicial a um menor com Diabetes Tipo 1.",
+    "pagina": 1,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Uniformes para servidores da Saúde",
+    "texto": "Contratação da APAC por R$ 8.300,00 para o fornecimento de uniformes profissionais destinados ao setor administrativo da Secretaria Municipal de Saúde.",
+    "pagina": 1,
+    "categoria": "saúde"
+   }
+  ],
+  "paginas": 1,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-09T04:59:23Z"
+ },
+ {
   "numero": 569,
   "data": "2026-12-07",
   "resumo": "Esta edição estabelece normas para o encerramento do exercício financeiro de 2026, restringindo o atendimento presencial ao público entre 10 e 31 de dezembro. Também traz a convocação de aprovados em concurso público para cargos na saúde e prazos para homologação de contemplados da Lei Aldir Blanc na cultura. Por fim, publica avisos de licitação para transporte de pacientes e combate à dengue.",
@@ -12745,5 +12786,89 @@
   "paginas": 2,
   "modelo": "gemini-3.5-flash",
   "gerado_em": "2026-12-08T06:54:21Z"
+ },
+ {
+  "numero": 272,
+  "data": "2025-07-31",
+  "resumo": "Esta edição do Diário Oficial traz a publicação do aviso de licitação para o Pregão Eletrônico nº 67/2025. O objetivo é a contratação de empresa para cessão de uso de software de gestão e auditoria do Valor Adicionado Municipal (VAF) para a Secretaria Municipal de Finanças. A sessão pública de lances está marcada para o dia 15 de agosto de 2025.",
+  "tipo": "licitação",
+  "prazo": "15 de agosto de 2025",
+  "relevancia": 1,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Finanças",
+   "Departamento de Licitações"
+  ],
+  "destaques": [
+   {
+    "titulo": "Licitação para software de gestão do VAF",
+    "texto": "Abertura do Pregão Eletrônico nº 67/2025 para cessão de uso de software web de monitoramento e auditoria do VAF por 12 meses. A sessão de lances ocorrerá no dia 15 de agosto de 2025, às 10h, no site Licitanet.",
+    "pagina": 1,
+    "categoria": "licitação"
+   }
+  ],
+  "paginas": 1,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-09T04:59:38Z"
+ },
+ {
+  "numero": 271,
+  "data": "2025-07-30",
+  "resumo": "A edição traz a punição da empresa MV L Construtora com 5 anos de inidoneidade por inexecução de contrato, convocação de empresa para obra do CRAS Vila Esperança e abertura de licitação para eleição de diretores escolares. Além disso, apresenta decretos de suplementação orçamentária superiores a R$ 6,4 milhões para saúde, obras, educação e para a Fundação Hospital Frei Gabriel.",
+  "tipo": "misto",
+  "prazo": "14/08/2025 (sessão do Pregão Eletrônico nº 063/2025) e 2 dias úteis (manifestação para convocação do CRAS)",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Educação e Inclusão",
+   "Secretaria Municipal do Meio Ambiente (SEMMA)",
+   "Departamento de Licitações",
+   "Fundo Municipal de Saúde",
+   "Fundação Hospital Frei Gabriel",
+   "Secretaria Municipal de Planejamento de Obras e Serviços Urbanos",
+   "Secretaria Municipal de Assistência Social",
+   "Secretaria Municipal de Cultura, Lazer, Esporte e Inclusão"
+  ],
+  "destaques": [
+   {
+    "titulo": "Inidoneidade por inexecução de contrato",
+    "texto": "A empresa MV L Construtora e Serviços Ltda teve decretada penalidade de inidoneidade para licitar e contratar com a Administração Pública pelo prazo de 5 anos devido à inexecução total do Contrato nº 136/2024.",
+    "pagina": 4,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Crédito suplementar por superávit de R$ 6,49 milhões",
+    "texto": "O Decreto 13.492 autorizou a aplicação de R$ 6,49 milhões em recursos acumulados do exercício anterior para reforçar ações de saúde, obras urbanas, transporte escolar e cultura.",
+    "pagina": 69,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Reforço orçamentário para a Fundação Hospital Frei Gabriel",
+    "texto": "Os Decretos 13.490 e 13.491 suplementam verbas para a Fundação Hospital Frei Gabriel visando à contratação de serviços de terceiros (pessoa física), aquisição de materiais de consumo e equipamentos.",
+    "pagina": 65,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Convocação para obra do CRAS Vila Esperança",
+    "texto": "Convocação da 2ª colocada GRS Serviços Especializados Ltda para assumir a execução da reforma e ampliação da futura instalação do CRAS. A empresa tem prazo de 2 dias úteis para manifestar interesse.",
+    "pagina": 6,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Licitação para eleição de diretores escolares",
+    "texto": "Abertura do Pregão Eletrônico nº 063/2025 para contratar empresa especializada na organização e execução da seleção e eleição de diretores e vice-diretores das escolas municipais. Sessão agendada para 14/08/2025 às 10h.",
+    "pagina": 6,
+    "categoria": "educação"
+   },
+   {
+    "titulo": "Compra de equipamentos para Saúde e Assistência Social",
+    "texto": "O Decreto 13.567 destinou R$ 175 mil de superávit financeiro para aquisição de equipamentos e materiais permanentes no Centro Estadual de Atenção Especializada e na Secretaria de Assistência Social.",
+    "pagina": 85,
+    "categoria": "saúde"
+   }
+  ],
+  "paginas": 85,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-09T05:01:20Z"
  }
 ]
