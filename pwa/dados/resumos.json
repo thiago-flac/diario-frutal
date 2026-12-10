@@ -1,5 +1,62 @@
 [
  {
+  "numero": 571,
+  "data": "2026-12-09",
+  "resumo": "Esta edição traz a criação do cargo de Agente Municipal de Trânsito com salário inicial de R$ 3.302,28, a instituição do calendário de feriados, pontos facultativos e recesso para 2027, além da autorização de R$ 4,9 milhões em crédito orçamentário para o pagamento do 13º salário dos servidores. Também foram alteradas regras para o Conselho Municipal de Contribuintes e nomeados membros de comissões e conselhos municipais.",
+  "tipo": "misto",
+  "prazo": "Validade de 30 dias para a Comissão do Auxílio Atleta e prazo de 90 dias para regulamentação do Boletim de Ocorrência de Acidentes de Trânsito (BOAT).",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Câmara Municipal de Frutal",
+   "Secretaria Municipal de Segurança Pública, Trânsito, Transportes e Mobilidade Urbana",
+   "Secretaria Municipal de Esportes",
+   "Secretaria Municipal de Educação e Inclusão",
+   "Secretaria Municipal de Finanças e Planejamento"
+  ],
+  "destaques": [
+   {
+    "titulo": "Criação do cargo de Agente Municipal de Trânsito",
+    "texto": "A Lei nº 7.067 cria 2 vagas efetivas para Agente Municipal de Trânsito com remuneração inicial de R$ 3.302,28 e jornada de 40 horas semanais. Exige-se ensino médio completo e CNH categorias A e B, autorizando-se seleção por concurso público ou PSS temporário.",
+    "pagina": 6,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Calendário oficial de feriados e recesso de 2027",
+    "texto": "O Decreto nº 14.430 define as datas de feriados e pontos facultativos municipais para o ano de 2027. Também estabelece o recesso funcional da prefeitura de 20/12/2027 a 02/01/2028, assegurada a manutenção dos serviços essenciais.",
+    "pagina": 22,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Crédito orçamentário de R$ 4,9 milhões para 13º salário",
+    "texto": "A Lei nº 7.068 autorizou o remanejamento orçamentário no montante de R$ 4.924.574,00 para garantir a adequação e o pagamento do 13º salário dos servidores municipais de diversas áreas.",
+    "pagina": 11,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Exigências para o Conselho Municipal de Contribuintes",
+    "texto": "A Lei nº 7.066 altera a composição dos representantes dos contribuintes no CMC, exigindo nível médio-técnico ou superior, além de comprovada experiência em direito tributário, contabilidade, administração, economia ou atividade empresarial.",
+    "pagina": 5,
+    "categoria": "tributo"
+   },
+   {
+    "titulo": "Comissão avaliadora do Auxílio Atleta",
+    "texto": "A Portaria nº 1.272 nomeia servidores para a Comissão Técnica de Avaliação das inscrições do edital do benefício Auxílio Atleta, estipulando prazo de validade de 30 dias para a comissão.",
+    "pagina": 1,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Nomeação de conselhos de educação (CAE e CACS-FUNDEB)",
+    "texto": "Os Decretos nº 14.428 e 14.429 nomeiam conselheiros titulares e suplentes do Conselho de Alimentação Escolar (mandato em 2027) e do CACS-FUNDEB (mandato 2027-2030).",
+    "pagina": 18,
+    "categoria": "educação"
+   }
+  ],
+  "paginas": 24,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-10T08:59:55Z"
+ },
+ {
   "numero": 570,
   "data": "2026-12-08",
   "resumo": "Esta edição reúne extratos de atas de registro de preços da Prefeitura de Frutal. Os documentos contemplam a compra e instalação de playgrounds e materiais de recreação para a rede municipal de ensino, confecção de uniformes administrativos para a saúde pela APAC e o fornecimento de insumos para diabetes em cumprimento a ordem judicial.",
@@ -12870,5 +12927,98 @@
   "paginas": 85,
   "modelo": "gemini-3.5-flash",
   "gerado_em": "2026-12-09T05:01:20Z"
+ },
+ {
+  "numero": 270,
+  "data": "2025-07-29",
+  "resumo": "Esta edição traz a aprovação e a reaprovação de dois grandes loteamentos urbanos (Quinta do Pomar e Parque Q3), com prazos definidos para execução de obras de infraestrutura. Traz também a sanção de inidoneidade por 5 anos à empresa MVL Construtora por descumprimento contratual, licitações para compra de materiais esportivos e assessoria técnica, além da nomeação dos conselheiros do COMTUR.",
+  "tipo": "misto",
+  "prazo": "04/08/2025",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Departamento de Licitações",
+   "Comissão Permanente de Processo Administrativo Sancionatório",
+   "Secretaria Municipal de Finanças e Planejamento",
+   "Secretaria Municipal do Produtor Rural",
+   "Conselho Municipal do Turismo - COMTUR"
+  ],
+  "destaques": [
+   {
+    "titulo": "Aprovação do Loteamento Quinta do Pomar",
+    "texto": "O Decreto nº 13.809 aprova o projeto do loteamento Quinta do Pomar, definindo caução de lotes como garantia e prazo de 48 meses para execução de obras de infraestrutura urbana.",
+    "pagina": 5,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Reaprovação do Loteamento Parque Q3",
+    "texto": "O Decreto nº 13.810 reaprova o loteamento Parque Q3 em uma área de 594 mil m², fixando garantia em lotes e prazo de 48 meses para a realização das obras de esgoto, água, asfalto e iluminação.",
+    "pagina": 8,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Inidoneidade da empresa MVL Construtora",
+    "texto": "Devido à inexecução total do Contrato nº 136/2024, a empresa MVL Construtora foi declarada inidônea por 5 anos para licitar ou contratar com a Administração Pública.",
+    "pagina": 4,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Dispensa de licitação para internação judicial",
+    "texto": "Contratação de clínica especializada para internação de paciente pelo período de 6 meses para tratamento de dependência química e transtornos mentais em atendimento a decisão judicial.",
+    "pagina": 2,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Licitação para registro de preços de materiais esportivos",
+    "texto": "O Pregão Eletrônico nº 65/2025 prevê a aquisição de materiais esportivos para projetos sociais, aulas de educação física, escolinhas e atividades em UBSs.",
+    "pagina": 2,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Nomeação de membros do COMTUR",
+    "texto": "O Decreto nº 13.811 nomeia os novos conselheiros titulares e suplentes do Conselho Municipal do Turismo, englobando representantes do governo local e do setor privado.",
+    "pagina": 11,
+    "categoria": "pessoal"
+   }
+  ],
+  "paginas": 12,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-10T09:00:41Z"
+ },
+ {
+  "numero": 269,
+  "data": "2025-07-28",
+  "resumo": "Esta edição informa a prorrogação por 12 meses do contrato de obras de pavimentação e drenagem urbana. Também traz dois avisos de licitação: um para contratar empresa para organizar a eleição de diretores escolares e outro para elaboração de projetos de arquitetura e engenharia para obras públicas.",
+  "tipo": "misto",
+  "prazo": "11/08/2025",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Planejamento, Obras e Serviços Urbanos",
+   "Secretaria Municipal de Educação"
+  ],
+  "destaques": [
+   {
+    "titulo": "Prorrogação de obras de pavimentação",
+    "texto": "O contrato com a Construtora CTC Ltda. para obras de pavimentação e drenagem em vias do município foi prorrogado por mais 12 meses, vigente de 10/06/2025 a 09/06/2026.",
+    "pagina": 1,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Licitação para seleção de diretores escolares",
+    "texto": "Pregão eletrônico marcado para 11/08/2025 visando contratar empresa para planejar e executar o processo de seleção e eleição de diretores e vice-diretores da rede municipal de ensino.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Licitação para projetos de engenharia",
+    "texto": "Pregão eletrônico marcado para 12/08/2025 para contratação de empresa especializada em elaboração de projetos executivos de arquitetura e engenharia para obras públicas.",
+    "pagina": 1,
+    "categoria": "licitação"
+   }
+  ],
+  "paginas": 1,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-10T09:00:53Z"
  }
 ]
