@@ -1,5 +1,61 @@
 [
  {
+  "numero": 572,
+  "data": "2026-12-10",
+  "resumo": "Esta edição divulga o calendário oficial de feriados, pontos facultativos e recesso municipal de Frutal para o ano de 2027. Também apresenta a aprovação do desmembramento residencial 'Nova Proença' e o descaucionamento de lotes em três loteamentos da cidade. Por fim, constam avisos de licitação para compra de ônibus escolares e equipamentos agrícolas, além da dispensa de licença ambiental para empresa privada e nomeação no Hospital Frei Gabriel.",
+  "tipo": "misto",
+  "prazo": "05/01/2027",
+  "relevancia": 2,
+  "orgaos": [
+   "Secretaria Municipal do Meio Ambiente - SEMMA",
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Obras",
+   "Secretaria do Produtor Rural",
+   "Fundação Hospital Frei Gabriel"
+  ],
+  "destaques": [
+   {
+    "titulo": "Calendário de feriados e recesso de 2027",
+    "texto": "O Decreto nº 14.430 estabelece os feriados e pontos facultativos de 2027 em Frutal e define o recesso funcional municipal de 20/12/2027 a 02/01/2028, resguardando os serviços essenciais.",
+    "pagina": 3,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Licitação para ônibus escolares novos",
+    "texto": "Foi publicado o Pregão Eletrônico nº 140/2026 para a aquisição de 2 ônibus escolares novos e acessíveis para o transporte de estudantes da Rede Pública Municipal de Ensino.",
+    "pagina": 12,
+    "categoria": "educação"
+   },
+   {
+    "titulo": "Aprovação do desmembramento Nova Proença",
+    "texto": "O Decreto nº 14.434 aprova o desmembramento 'Nova Proença', exigindo registro em cartório no prazo de 180 dias e execução das obras de infraestrutura em até 48 meses.",
+    "pagina": 9,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Licitação de equipamento para o Produtor Rural",
+    "texto": "Aviso do Pregão Eletrônico nº 138/2026 para compra de 01 subsolador agrícola de 5 hastes com rodas para atendimento à Secretaria do Produtor Rural.",
+    "pagina": 12,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Liberação de caução em três loteamentos",
+    "texto": "Os Decretos nº 14.431, 14.432 e 14.433 autorizaram o descaucionamento de lotes nos loteamentos Chácaras Boa Vista, Jardim Europa e Nova Brasília após verificação de obras.",
+    "pagina": 6,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Dispensa de licenciamento ambiental",
+    "texto": "A SEMMA emitou a Certidão nº 050/2026 dispensando de licença as atividades de oficina e lava jato de maquinários próprios da empresa Arakaki Máquinas e Implementos Agrícolas.",
+    "pagina": 1,
+    "categoria": "outro"
+   }
+  ],
+  "paginas": 12,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-11T10:34:50Z"
+ },
+ {
   "numero": 571,
   "data": "2026-12-09",
   "resumo": "Esta edição traz a criação do cargo de Agente Municipal de Trânsito com salário inicial de R$ 3.302,28, a instituição do calendário de feriados, pontos facultativos e recesso para 2027, além da autorização de R$ 4,9 milhões em crédito orçamentário para o pagamento do 13º salário dos servidores. Também foram alteradas regras para o Conselho Municipal de Contribuintes e nomeados membros de comissões e conselhos municipais.",
@@ -13020,5 +13076,69 @@
   "paginas": 1,
   "modelo": "gemini-3.5-flash",
   "gerado_em": "2026-12-10T09:00:53Z"
+ },
+ {
+  "numero": 268,
+  "data": "2025-07-24",
+  "resumo": "Esta edição do Diário Oficial contém exclusivamente atos da Secretaria Municipal do Meio Ambiente (SEMMA). Foram emitidos dois documentos ambientais com validade de 10 anos: uma Licença Ambiental Simplificada para a Fazenda Rocinha e uma Certidão de Dispensa de Licenciamento Ambiental para a Auto Mecânica Dieseltec.",
+  "tipo": "ato",
+  "prazo": "23/07/2035",
+  "relevancia": 0,
+  "orgaos": [
+   "Secretaria Municipal de Meio Ambiente de Frutal"
+  ],
+  "destaques": [
+   {
+    "titulo": "Licença Ambiental Simplificada - Fazenda Rocinha",
+    "texto": "A SEMMA concedeu a Licença Ambiental Simplificada (LAS/Cadastro nº 041/2025) para a Fazenda Rocinha para culturas agrícolas e criação de bovinos em pastagem. A licença tem validade de 10 anos, vencendo em 23/07/2035.",
+    "pagina": 1,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Dispensa de Licenciamento - Auto Mecânica Dieseltec",
+    "texto": "Foi emitida a Certidão de Dispensa de Licenciamento Ambiental nº 042/2025 para serviços de manutenção mecânica. O estabelecimento deve cumprir condicionantes como destinação anual de resíduos perigosos e uso de caixa separadora de água e óleo.",
+    "pagina": 3,
+    "categoria": "outro"
+   }
+  ],
+  "paginas": 4,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-11T10:35:27Z"
+ },
+ {
+  "numero": 267,
+  "data": "2025-07-23",
+  "resumo": "A edição apresenta um pregão eletrônico para compra de aparelhos celulares destinados a secretarias municipais e uma dispensa eletrônica para contratação de clínica para internação de paciente por decisão judicial. Também traz a abertura de um Processo Administrativo Disciplinar para apurar conduta de servidor lotado no Centro de Zoonoses.",
+  "tipo": "misto",
+  "prazo": "29/07/2025",
+  "relevancia": 1,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Departamento de Licitações",
+   "Secretaria de Administração"
+  ],
+  "destaques": [
+   {
+    "titulo": "Pregão para compra de celulares",
+    "texto": "Abertura de pregão eletrônico para registro de preços visando a aquisição de aparelhos celulares para secretarias municipais. A sessão de lances será no dia 12 de agosto de 2025.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Dispensa para internação clínica judicial",
+    "texto": "Contratação de clínica especializada para internação de paciente por 6 meses para tratamento de dependência química e transtornos mentais, em cumprimento a decisão judicial. Disputa de preços em 29/07/2025.",
+    "pagina": 1,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Processo Administrativo Disciplinar",
+    "texto": "Instauração de PAD (Portaria nº 1.166/2025) para apurar irregularidades atribuídas a servidor da Manutenção do Centro de Zoonoses, com prazo de 60 dias para conclusão.",
+    "pagina": 2,
+    "categoria": "pessoal"
+   }
+  ],
+  "paginas": 2,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-11T10:36:06Z"
  }
 ]
