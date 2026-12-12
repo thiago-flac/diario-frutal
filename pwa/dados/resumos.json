@@ -13140,5 +13140,132 @@
   "paginas": 2,
   "modelo": "gemini-3.5-flash",
   "gerado_em": "2026-12-11T10:36:06Z"
+ },
+ {
+  "numero": 266,
+  "data": "2025-07-22",
+  "resumo": "A edição traz a regulamentação municipal do Marco Regulatório das Organizações da Sociedade Civil (MROSC) pelo Decreto nº 13.792/2025 e a padronização dos formulários de prestação de contas. Além disso, traz o Decreto nº 13.805/2025 sobre substitutos tributários, a criação da comissão da 1ª Conferência de Desenvolvimento Rural e a contratação de show para a 11ª Feira do Abacaxi.",
+  "tipo": "misto",
+  "prazo": "02/08/2025",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal do Produtor Rural"
+  ],
+  "destaques": [
+   {
+    "titulo": "Regulamentação de parcerias com OSCs",
+    "texto": "O Decreto nº 13.792/2025 regulamenta a Lei Federal nº 13.019/2014 no município, definindo regras de chamamento público, gestão e prestação de contas para entidades que firmam parcerias com a Prefeitura.",
+    "pagina": 3,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Atualização da lista de substitutos tributários",
+    "texto": "O Decreto nº 13.805/2025 altera o anexo do Decreto nº 8.016/2010, atualizando quais empresas passam a ser responsáveis tributárias por substituição no município de Frutal.",
+    "pagina": 59,
+    "categoria": "tributo"
+   },
+   {
+    "titulo": "Padronização de formulários e prestação de contas para OSCs",
+    "texto": "A Prefeitura publicou os modelos de declarações, plano de trabalho e relatórios financeiros que devem ser preenchidos pelas Organizações da Sociedade Civil em convênios e parcerias municipais.",
+    "pagina": 32,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Show para a Feira do Abacaxi",
+    "texto": "Contratação da dupla sertaneja Cleiton e Rafael no valor de R$ 2.500,00 para apresentação artística no dia 02/08/2025 na 11ª Feira do Agronegócio do Abacaxi, no Distrito de Aparecida de Minas.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Comissão da Conferência Rural",
+    "texto": "A Portaria nº 1.165/2025 nomeia os membros da Comissão Especial responsável por organizar a 1ª Conferência Municipal de Desenvolvimento Rural Sustentável.",
+    "pagina": 2,
+    "categoria": "outro"
+   }
+  ],
+  "paginas": 62,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-12T10:45:21Z"
+ },
+ {
+  "numero": 265,
+  "data": "2025-07-21",
+  "resumo": "Esta edição traz o edital da 4ª Edição do Casamento Comunitário de Frutal, com inscrições abertas de 22 de julho a 22 de agosto para casais de baixa renda. Destaca-se também a homologação do resultado final do Processo Seletivo Simplificado nº 005/2025 para contratações temporárias. Por fim, o diário traz a liberação de caução de lotes no Loteamento Residencial Centrô e a convocação para a 1ª Conferência Municipal de Desenvolvimento Rural Sustentável.",
+  "tipo": "misto",
+  "prazo": "Inscrições do Casamento Comunitário: 22/07/2025 a 22/08/2025",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Assistência Social",
+   "Secretaria Municipal de Obras",
+   "Conselho Municipal de Desenvolvimento Rural",
+   "Secretaria Municipal do Produtor Rural"
+  ],
+  "destaques": [
+   {
+    "titulo": "Inscrições para o 4º Casamento Comunitário",
+    "texto": "Abertura de inscrições para selecionar até 30 casais com renda familiar de até três salários mínimos cadastrados no CadÚnico. A cerimônia ocorrerá em 20/09/2025 e o atendimento presencial é feito na Secretaria de Assistência Social.",
+    "pagina": 2,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Homologação do PSS nº 005/2025",
+    "texto": "Foi homologado o resultado final do Processo Seletivo Simplificado nº 005/2025 para contratação temporária. O resultado integral pode ser consultado no site da Prefeitura.",
+    "pagina": 10,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Convocação para Conferência Rural Sustentável",
+    "texto": "Convocação de agricultores familiares e sociedade civil para a 1ª Conferência Municipal de Desenvolvimento Rural Sustentável. O evento será no dia 17 de setembro de 2025, às 19h, no Rotary Club de Frutal Sul.",
+    "pagina": 12,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Descaucionamento de lotes no Residencial Centrô",
+    "texto": "Decreto que libera os lotes de 01 a 09 da Quadra 1672 do Loteamento Residencial Centrô após conclusão e aceitação das obras de infraestrutura e urbanização.",
+    "pagina": 11,
+    "categoria": "obras"
+   }
+  ],
+  "paginas": 12,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-12T10:45:52Z"
+ },
+ {
+  "numero": 264,
+  "data": "2025-07-18",
+  "resumo": "Esta edição publica dois avisos de licitação por pregão eletrônico para a compra de computadores e gêneros hortifrutigranjeiros. Além disso, traz o Decreto nº 13.806/2025, que oficializa a aprovação do loteamento 'Chácaras Boa Vista', fixando normas, caução de lotes e prazos para execução das obras de infraestrutura urbana.",
+  "tipo": "misto",
+  "prazo": "01/08/2025",
+  "relevancia": 2,
+  "orgaos": [
+   "Departamento de Licitações",
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Planejamento, Obras e Serviços Urbanos"
+  ],
+  "destaques": [
+   {
+    "titulo": "Licitação para aquisição de computadores",
+    "texto": "Pregão Eletrônico RP nº 54/2025 para aquisição parcelada de microcomputadores destinados às secretarias municipais. O início da fase de lances está marcado para 05 de agosto de 2025, às 08:45.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Licitação de gêneros hortifrutigranjeiros",
+    "texto": "Pregão Eletrônico RP nº 59/2025 para fornecimento futuro de produtos hortifrutigranjeiros para atender as secretarias da prefeitura. Abertura da sessão de lances em 01 de agosto de 2025, às 08:30.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Aprovação do loteamento Chácaras Boa Vista",
+    "texto": "Decreto nº 13.806/2025 aprova o loteamento 'Chácaras Boa Vista', estabelecendo o prazo de 180 dias para registro em cartório e 48 meses para conclusão de obras de água, esgoto, energia e pavimentação.",
+    "pagina": 2,
+    "categoria": "obras"
+   }
+  ],
+  "paginas": 4,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-12T10:46:25Z"
  }
 ]
