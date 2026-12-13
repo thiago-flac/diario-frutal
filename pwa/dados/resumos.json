@@ -1,5 +1,63 @@
 [
  {
+  "numero": 573,
+  "data": "2026-12-11",
+  "resumo": "Esta edição publica a Lei Complementar nº 150/2026, que regulamenta o regime de teletrabalho (home office) para servidores dos Poderes Executivo e Legislativo. Traz também a aprovação do desmembramento do Loteamento Santa Clara pelo Decreto nº 14.435/2026 e avisos de licitação para aquisição de ônibus escolares, gerador para o CPD e construção de sanitários acessíveis no velório municipal. Além disso, a ata do Conselho Municipal de Cultura detalha o futuro edital de fomento cultural no valor de R$ 150 mil.",
+  "tipo": "misto",
+  "prazo": "03/02/2027",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal do Produtor Rural",
+   "Secretaria Municipal de Serviços Urbanos",
+   "Secretaria Municipal de Educação",
+   "Câmara Municipal de Frutal",
+   "Fundação Hospital Frei Gabriel",
+   "Conselho Municipal de Cultura"
+  ],
+  "destaques": [
+   {
+    "titulo": "Regulamentação do Teletrabalho",
+    "texto": "A Lei Complementar nº 150/2026 institui o regime de home office para servidores públicos municipais mediante plano individual de trabalho, sem pagamento de horas extras.",
+    "pagina": 3,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Aprovação do Loteamento Santa Clara",
+    "texto": "O Decreto nº 14.435/2026 aprova o desmembramento urbano, fixando 180 dias para registro em cartório e 48 meses para conclusão das obras de infraestrutura.",
+    "pagina": 10,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Edital de Fomento Cultural de R$ 150 mil",
+    "texto": "O Conselho de Cultura alinhou o edital de incentivo a artistas locais com orçamento próprio. Inscrições previstas de 04/01/2027 a 03/02/2027.",
+    "pagina": 17,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Compra de Ônibus Escolares",
+    "texto": "O Pregão nº 140/2026 visa adquirir 2 ônibus novos e acessíveis para o transporte de estudantes da rede pública municipal. Sessão em 05/01/2027.",
+    "pagina": 1,
+    "categoria": "educação"
+   },
+   {
+    "titulo": "Reforma do Velório Municipal",
+    "texto": "O Pregão nº 139/2026 contratará empresa para a construção de sanitários PNE no velório da Praça da Saudade. Sessão em 11/01/2027.",
+    "pagina": 1,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Gerador de Energia para CPD",
+    "texto": "O Pregão nº 142/2026 prevê aquisição e instalação de grupo moto-gerador a diesel para assegurar a infraestrutura tecnológica da prefeitura. Sessão em 13/01/2027.",
+    "pagina": 2,
+    "categoria": "licitação"
+   }
+  ],
+  "paginas": 18,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-13T08:52:25Z"
+ },
+ {
   "numero": 572,
   "data": "2026-12-10",
   "resumo": "Esta edição divulga o calendário oficial de feriados, pontos facultativos e recesso municipal de Frutal para o ano de 2027. Também apresenta a aprovação do desmembramento residencial 'Nova Proença' e o descaucionamento de lotes em três loteamentos da cidade. Por fim, constam avisos de licitação para compra de ônibus escolares e equipamentos agrícolas, além da dispensa de licença ambiental para empresa privada e nomeação no Hospital Frei Gabriel.",
@@ -13267,5 +13325,61 @@
   "paginas": 4,
   "modelo": "gemini-3.5-flash",
   "gerado_em": "2026-12-12T10:46:25Z"
+ },
+ {
+  "numero": 263,
+  "data": "2025-07-17",
+  "resumo": "A edição traz a prorrogação de contratos importantes para o município, incluindo a obra da quadra escolar em Aparecida de Minas e a destinação de resíduos sólidos. Destaca também a formalização de repasses financeiros a entidades sociais (Pio XII e APAE), contratação de shows para a 11ª Feira do Abacaxi, instauração de Processo Administrativo Disciplinar (PAD) contra servidoras e alteração na lista de substitutos tributários municipais.",
+  "tipo": "misto",
+  "prazo": "03/08/2025",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Planejamento, Obras e Serviços Urbanos",
+   "Secretaria Municipal de Meio Ambiente",
+   "Secretaria Municipal de Assistência Social",
+   "Secretaria Municipal do Desenvolvimento Econômico, Parcerias, Turismo e Inovação"
+  ],
+  "destaques": [
+   {
+    "titulo": "Construção de quadra escolar prorrogada",
+    "texto": "O prazo da obra de construção da quadra poliesportiva na Escola Municipal Antônio Aparecido de Queiroz (Distrito de Aparecida de Minas) foi estendido por 120 dias, com vigência até 24/10/2025.",
+    "pagina": 1,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Destinação de lixo urbano renovada",
+    "texto": "Prorrogado por 6 meses o contrato para serviços de disposição e destinação final de resíduos sólidos domicoriais e comerciais em aterro sanitário, no valor estimado de R$ 848.400,00.",
+    "pagina": 1,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Contratação de shows para a Feira do Abacaxi",
+    "texto": "Contratados por inexigibilidade os cantores Amarildo (R$ 3.000,00) e Kenny Roggers (R$ 5.500,00) para apresentações artísticas no dia 03 de agosto de 2025, na 11ª Feira do Agronegócio do Abacaxi em Aparecida de Minas.",
+    "pagina": 3,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Abertura de Processo Administrativo Disciplinar",
+    "texto": "Instaurado PAD contra duas servidoras da Secretaria Municipal de Assistência Social para apurar irregularidades constatadas na Sindicância nº 007/2025. A comissão tem 60 dias para conclusão.",
+    "pagina": 22,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Atualização da retenção na fonte do ISS",
+    "texto": "Decreto nº 13.805/2025 altera a lista de empresas e entidades nomeadas como responsáveis tributários por substituição no município de Frutal.",
+    "pagina": 25,
+    "categoria": "tributo"
+   },
+   {
+    "titulo": "Repasse de recursos para entidades sociais",
+    "texto": "Firmados Termos de Fomento para repasses financeiros anuais à Assistência Social Pio XII (R$ 415,8 mil), Casa da Criança (R$ 183 mil) e APAE (R$ 40,7 mil).",
+    "pagina": 2,
+    "categoria": "outro"
+   }
+  ],
+  "paginas": 32,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-13T08:57:23Z"
  }
 ]
