@@ -1,5 +1,73 @@
 [
  {
+  "numero": 574,
+  "data": "2026-12-14",
+  "resumo": "Esta edição do Diário Oficial de Frutal apresenta o Consolidado Geral do Planejamento de Governo e Orçamento para o exercício de 2027, detalhando as estimativas de receitas e fixação de despesas no valor total de R$ 423.385.200,00, além de demonstrativos de pessoal, saúde, educação e dotações de diversos fundos e secretarias municipais.",
+  "tipo": "plano",
+  "prazo": "2027",
+  "relevancia": 1,
+  "orgaos": [
+   "Município de Frutal",
+   "Câmara Municipal de Frutal",
+   "Prefeitura Municipal de Frutal",
+   "Fundação Hospital Frei Gabriel",
+   "Secretaria Municipal de Planejamento de Obras",
+   "Secretaria de Finanças e Planejamento",
+   "Secretaria Municipal de Meio Ambiente",
+   "Secretaria Municipal de Saúde",
+   "Secretaria Municipal de Educação",
+   "Secretaria Municipal de Esporte",
+   "Secretaria Municipal de Desenvolvimento Econômico, Parcerias e Inovação",
+   "Fundo Municipal de Assistência Social",
+   "Fundo Municipal dos Direitos Pessoa Idosa",
+   "Fundo Municipal de Esporte e Lazer",
+   "Fundo Municipal Proteção e Defesa do Consumidor",
+   "Fundo Municipal de Cultura",
+   "Fundo Municipal de Protecao ao Patrimonio Cultural"
+  ],
+  "destaques": [
+   {
+    "titulo": "Orçamento Geral 2027",
+    "texto": "Fixação da receita e da despesa orçada do município de Frutal para o exercício de 2027 no valor total de R$ 423.385.200,00.",
+    "pagina": 28,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Aplicação em Saúde",
+    "texto": "O município atingiu o percentual de 32,07% de aplicação de recursos em saúde, superando o mínimo constitucional exigido.",
+    "pagina": 64,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Aplicação na Educação",
+    "texto": "O gasto válido com a Manutenção e Desenvolvimento do Ensino (MDE) atingiu 26,44%, cumprindo a exigência constitucional.",
+    "pagina": 67,
+    "categoria": "educação"
+   },
+   {
+    "titulo": "Gastos com Pessoal",
+    "texto": "O demonstrativo fixa o gasto total com pessoal e encargos sociais do município em R$ 252.093.060,00, mantendo-se dentro dos limites da Lei de Responsabilidade Fiscal.",
+    "pagina": 74,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Serviço da Dívida e Operações",
+    "texto": "Estão previstos gastos anuais com os serviços da dívida consolidada no valor de R$ 48.317.836,50 e contratação anual de operação de crédito de até R$ 67.224.816,00.",
+    "pagina": 74,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Assistência Social e CRAS",
+    "texto": "Detalhamento de dotações orçamentárias do Fundo Municipal de Assistência Social para a manutenção de programas como o SUAS, CRAS, Bolsa Família e atendimento à infância e idosos.",
+    "pagina": 113,
+    "categoria": "norma"
+   }
+  ],
+  "paginas": 134,
+  "modelo": "gemini-flash-lite-latest",
+  "gerado_em": "2026-12-15T15:33:21Z"
+ },
+ {
   "numero": 573,
   "data": "2026-12-11",
   "resumo": "Esta edição publica a Lei Complementar nº 150/2026, que regulamenta o regime de teletrabalho (home office) para servidores dos Poderes Executivo e Legislativo. Traz também a aprovação do desmembramento do Loteamento Santa Clara pelo Decreto nº 14.435/2026 e avisos de licitação para aquisição de ônibus escolares, gerador para o CPD e construção de sanitários acessíveis no velório municipal. Além disso, a ata do Conselho Municipal de Cultura detalha o futuro edital de fomento cultural no valor de R$ 150 mil.",
