@@ -1,5 +1,64 @@
 [
  {
+  "numero": 576,
+  "data": "2026-12-16",
+  "resumo": "Esta edição traz a aprovação da Lei nº 7.072/2026, que autoriza Frutal a integrar o consórcio intermunicipal CIDES, além de licitações para a gestão do Cartão Social e serviços de TI. Também se destacam a nomeação da coordenação do Comitê da Primeira Infância, a contratação de obras para poço tubular em escola municipal e atos de processos disciplinares funcionais.",
+  "tipo": "misto",
+  "prazo": "08/01/2027",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Secretaria Municipal de Administração",
+   "Secretaria Municipal de Assistência Social",
+   "Secretaria Municipal de Educação",
+   "Secretaria Municipal de Saúde",
+   "Câmara Municipal de Frutal",
+   "Tribunal Regional do Trabalho da 3ª Região",
+   "Consórcio Público Intermunicipal de Desenvolvimento Sustentável do Triângulo Mineiro e Alto Paranaíba (CIDES)"
+  ],
+  "destaques": [
+   {
+    "titulo": "Licitação para gestão do Cartão Social",
+    "texto": "Aviso do Pregão Eletrônico nº 144/2026 para contratação de empresa de gerenciamento de Cartão Social com chip/senha, garantindo a compra de alimentos e produtos de higiene para beneficiários da Assistência Social. Sessão em 08/01/2027.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Perfuração de poço em escola municipal",
+    "texto": "Extrato do Contrato nº 191/2026 (R$ 17.400,00) para perfuração, instalação de bomba e regularização ambiental de poço tubular na Escola Municipal Frei Teodósio.",
+    "pagina": 2,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Participação no Consórcio CIDES",
+    "texto": "Lei nº 7.072/2026 autoriza a inclusão do município no Consórcio Público Intermunicipal de Desenvolvimento Sustentável do Triângulo Mineiro e Alto Paranaíba.",
+    "pagina": 3,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Coordenação da Primeira Infância",
+    "texto": "Portaria nº 1.275/2026 designa Dei Ferreira de Paula Mendes e Juliana Dias Leali para os cargos não remunerados de coordenadora e vice-coordenadora do Comitê Intersetorial da Primeira Infância.",
+    "pagina": 5,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Suspensão de servidora da Residência Inclusiva",
+    "texto": "Portaria nº 1.277/2026 aplica penalidade de 60 dias de suspensão sem remuneração a cuidadora social por inobservância de deveres no atendimento a acolhido acamado.",
+    "pagina": 8,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Cessão de servidor ao TRT-3",
+    "texto": "Decreto nº 14.442/2026 autoriza a cessão de motorista efetivo para exercer função no Tribunal Regional do Trabalho da 3ª Região até 31/12/2028, sem custos para a prefeitura.",
+    "pagina": 10,
+    "categoria": "pessoal"
+   }
+  ],
+  "paginas": 10,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-17T01:34:56Z"
+ },
+ {
   "numero": 575,
   "data": "2026-12-15",
   "resumo": "Esta edição traz os avisos de abertura de duas licitações para aquisição de insumos laboratoriais de saúde e licenças de software antivírus. Apresenta o Decreto nº 14.440/2026, que regulamenta o funcionamento, horários e proibições de conduta no Ecoparque das Sucupiras. Contém também a nomeação de membros do Fundo Municipal de Habitação e a concessão de licença ambiental para extração de cascalho.",
