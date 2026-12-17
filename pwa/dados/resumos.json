@@ -1,5 +1,54 @@
 [
  {
+  "numero": 577,
+  "data": "2026-12-17",
+  "resumo": "Esta edição traz o Decreto nº 14.444/2026, que institui o Comitê Municipal de Gestão de Crise para enfrentamento dos impactos do fenômeno El Niño 2026/2027 em Frutal. O município também publicou a contratação do consórcio CISALP por R$ 1,38 milhão para oferta de consultas e exames especializados de saúde. Além disso, consta licitação marcada para janeiro de 2027 referente à instalação de reservatório de água no Cemitério Municipal e homologações para insumos do Centro de Zoonoses.",
+  "tipo": "misto",
+  "prazo": "18/01/2027",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Departamento de Licitações",
+   "Coordenadoria Municipal de Proteção e Defesa Civil (COMPDEC)",
+   "Secretaria Municipal de Saúde"
+  ],
+  "destaques": [
+   {
+    "titulo": "Comitê de Gestão de Crise para o El Niño",
+    "texto": "Instituído pelo Decreto nº 14.444/2026 para coordenar ações preventivas e operacionais contra eventos climáticos extremos e agravos à saúde no ciclo 2026/2027.",
+    "pagina": 3,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Contratação de exames e consultas via CISALP",
+    "texto": "Extrato de contrato de R$ 1.381.046,00 com o Consórcio Intermunicipal de Saúde do Alto Paranaíba para ampliação dos atendimentos de saúde especializada à população.",
+    "pagina": 2,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Licitação para reservatório no Cemitério Municipal",
+    "texto": "Pregão Eletrônico nº 141/2026 prevê a contratação de empresa para instalar um reservatório metálico de 20.000 litros e estrutura completa de operação.",
+    "pagina": 1,
+    "categoria": "licitação"
+   },
+   {
+    "titulo": "Insumos e equipamentos para Controle de Zoonoses",
+    "texto": "Ata de Registro de Preços nº 082/2026 formaliza a aquisição de materiais de consumo e equipamentos para o Centro de Controle de Zoonoses (CCZ).",
+    "pagina": 1,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Tampas de carneira para o Cemitério Municipal",
+    "texto": "Ata de Registro de Preços nº 050/2026 homologa R$ 196.500,00 para fornecimento de tampas de carneira destinadas aos sepultamentos na cidade.",
+    "pagina": 2,
+    "categoria": "outro"
+   }
+  ],
+  "paginas": 4,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-17T23:49:42Z"
+ },
+ {
   "numero": 576,
   "data": "2026-12-16",
   "resumo": "Esta edição traz a aprovação da Lei nº 7.072/2026, que autoriza Frutal a integrar o consórcio intermunicipal CIDES, além de licitações para a gestão do Cartão Social e serviços de TI. Também se destacam a nomeação da coordenação do Comitê da Primeira Infância, a contratação de obras para poço tubular em escola municipal e atos de processos disciplinares funcionais.",
