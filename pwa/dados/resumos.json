@@ -1,5 +1,53 @@
 [
  {
+  "numero": 578,
+  "data": "2026-12-18",
+  "resumo": "Esta edição publica avisos de licitação para salas sensoriais, playgrounds escolares e ampliação de muro em escola municipal, além de contratação em saúde por ordem judicial. Apresenta também a suspensão de prazos em processos disciplinares durante o recesso de fim de ano e o resultado preliminar do chamamento público de OSCs na área da educação.",
+  "tipo": "misto",
+  "prazo": "08/01/2027",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Departamento de Licitações",
+   "Secretaria Municipal de Educação e Inclusão"
+  ],
+  "destaques": [
+   {
+    "titulo": "Salas Sensoriais e Playgrounds Escolares",
+    "texto": "Abertura dos Pregões Eletrônicos nº 150/2026 e 151/2026 para implantação de Sala Sensorial e aquisição de 8 playgrounds para a rede municipal de ensino. Lances agendados para 06/01/2027.",
+    "pagina": 1,
+    "categoria": "educação"
+   },
+   {
+    "titulo": "Obra em Muro da Escola Frei Teodósio",
+    "texto": "Aviso de licitação para contratação de empresa visando o aumento da altura dos muros da Escola Frei Teodósio. Abertura da sessão marcada para 21/01/2027.",
+    "pagina": 2,
+    "categoria": "obras"
+   },
+   {
+    "titulo": "Internação Psiquiátrica Compulsória",
+    "texto": "Dispensa Eletrônica nº 20/2026 para contratação de serviços de internação psiquiátrica compulsória por 12 meses em cumprimento a decisão judicial. Disputa em 30/12/2026.",
+    "pagina": 2,
+    "categoria": "saúde"
+   },
+   {
+    "titulo": "Suspensão de Prazos de PADs e Sindicâncias",
+    "texto": "Portaria nº 1.279/2026 suspende a contagem de prazos de processos disciplinares e sindicâncias no Poder Executivo até 10/01/2027, com retoma dos trabalhos em 11/01/2027.",
+    "pagina": 3,
+    "categoria": "pessoal"
+   },
+   {
+    "titulo": "Resultado Preliminar de Chamamento de OSCs",
+    "texto": "Divulgada a classificação preliminar do Edital nº 01/2026 da Educação, liderado pelo CEI Nosso Lar Júlia Carvalho. Recursos devem ser entregues presencialmente de 04/01/2027 a 08/01/2027.",
+    "pagina": 4,
+    "categoria": "educação"
+   }
+  ],
+  "paginas": 4,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-18T23:57:05Z"
+ },
+ {
   "numero": 577,
   "data": "2026-12-17",
   "resumo": "Esta edição traz o Decreto nº 14.444/2026, que institui o Comitê Municipal de Gestão de Crise para enfrentamento dos impactos do fenômeno El Niño 2026/2027 em Frutal. O município também publicou a contratação do consórcio CISALP por R$ 1,38 milhão para oferta de consultas e exames especializados de saúde. Além disso, consta licitação marcada para janeiro de 2027 referente à instalação de reservatório de água no Cemitério Municipal e homologações para insumos do Centro de Zoonoses.",
