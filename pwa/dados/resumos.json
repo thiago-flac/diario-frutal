@@ -1,5 +1,59 @@
 [
  {
+  "numero": 579,
+  "data": "2026-12-23",
+  "resumo": "Esta edição publica a Lei Complementar Nº 151/2026, que estabelece regras para caracterização, fiscalização e cobrança do devedor contumaz de tributos em Frutal.\nA legislação define critérios objetivos de inadimplência (débitos a partir de R$ 30.000,00), cria o Cadastro Municipal de Devedores Contumazes e o Fundo Tributário Municipal.\nTambém disciplina garantias de defesa ao contribuinte, regras para emissão de ITBI e a aplicação do teto remuneratório federal para auditores e servidores da fiscalização.",
+  "tipo": "lei",
+  "prazo": "Lei entra em vigor em 90 dias; o Executivo tem 180 dias para regulamentação.",
+  "relevancia": 2,
+  "orgaos": [
+   "Prefeitura Municipal de Frutal",
+   "Câmara Municipal de Frutal",
+   "Secretaria Municipal responsável pela Administração Tributária"
+  ],
+  "destaques": [
+   {
+    "titulo": "Critérios para devedor contumaz",
+    "texto": "Enquadra quem possui débitos não garantidos a partir de R$ 30.000,00 e deixa de recolher tributos por 4 meses consecutivos ou 6 alternados em um período de 12 meses.",
+    "pagina": 2,
+    "categoria": "tributo"
+   },
+   {
+    "titulo": "Prazo de 30 dias para defesa",
+    "texto": "Ao ser notificado da apuração, o contribuinte terá 30 dias para pagar, parcelar, apresentar defesa ou comprovar bens. A defesa suspende a inclusão no cadastro restritivo.",
+    "pagina": 2,
+    "categoria": "norma"
+   },
+   {
+    "titulo": "Garantia na emissão de ITBI",
+    "texto": "Fica proibido condicionar a lavratura, registro imobiliário ou emissão de guia de ITBI ao pagamento de débitos fiscais não relacionados àquela transação específica.",
+    "pagina": 5,
+    "categoria": "tributo"
+   },
+   {
+    "titulo": "Cadastro de Devedores Contumazes",
+    "texto": "Inscrição ocorrerá após decisão definitiva, podendo gerar fiscalização especial e impedimento de contratar com a Prefeitura nos termos da lei de licitações.",
+    "pagina": 5,
+    "categoria": "tributo"
+   },
+   {
+    "titulo": "Criação do Fundo Tributário",
+    "texto": "Fundo destinado à modernização e tecnologia da fiscalização, composto por dotações e pelo repasse de 2% das multas/encargos recuperados de devedores contumazes.",
+    "pagina": 8,
+    "categoria": "outro"
+   },
+   {
+    "titulo": "Teto salarial da Administração Tributária",
+    "texto": "Fixa que os servidores efetivos das carreiras específicas de fiscalização tributária submetem-se ao limite remuneratório constitucional aplicado aos servidores da União.",
+    "pagina": 8,
+    "categoria": "pessoal"
+   }
+  ],
+  "paginas": 9,
+  "modelo": "gemini-3.5-flash",
+  "gerado_em": "2026-12-24T00:45:44Z"
+ },
+ {
   "numero": 578,
   "data": "2026-12-18",
   "resumo": "Esta edição publica avisos de licitação para salas sensoriais, playgrounds escolares e ampliação de muro em escola municipal, além de contratação em saúde por ordem judicial. Apresenta também a suspensão de prazos em processos disciplinares durante o recesso de fim de ano e o resultado preliminar do chamamento público de OSCs na área da educação.",
